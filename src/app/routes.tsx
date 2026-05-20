@@ -25,10 +25,6 @@ export const router = createBrowserRouter([
         Component: Dashboard,
       },
       {
-        path: 'recipes',
-        Component: Recipes,
-      },
-      {
         path: 'metrics',
         Component: Metrics,
       },

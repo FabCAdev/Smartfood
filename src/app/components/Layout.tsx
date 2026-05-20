@@ -55,17 +55,6 @@ export function Layout() {
                 <span className="hidden sm:inline">Compras</span>
               </Link>
               <Link
-                to="/recipes"
-                className={`flex items-center gap-2 px-4 py-2 rounded-lg transition-all ${
-                  isActive('/recipes')
-                    ? 'bg-emerald-100 text-emerald-700'
-                    : 'text-gray-600 hover:bg-gray-100'
-                }`}
-              >
-                <ChefHat className="size-4" />
-                <span className="hidden sm:inline">Recetas IA</span>
-              </Link>
-              <Link
                 to="/metrics"
                 className={`flex items-center gap-2 px-4 py-2 rounded-lg transition-all ${
                   isActive('/metrics')
